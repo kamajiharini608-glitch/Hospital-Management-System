@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Hospital Management System</h1>
+
+    <div class="card">
+
+        <h2>Patient Registration</h2>
+
+        <input type="text" id="name" placeholder="Patient Name">
+
+        <input type="number" id="age" placeholder="Age">
+
+        <button onclick="addPatient()">Add Patient</button>
+
+    </div>
+
+    <h2>Patient Records</h2>
+
+    <table id="patientTable">
+
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
